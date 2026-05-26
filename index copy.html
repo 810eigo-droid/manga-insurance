@@ -1,0 +1,2466 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#f5efe4">
+<title>1000万円の保険金 受取の経緯</title>
+<meta name="description" content="静香おばさんからの養老保険1000万円。2015年から2026年までの経緯を漫画と詳細記録で残します。">
+
+<meta property="og:title" content="1000万円の保険金 受取の経緯">
+<meta property="og:description" content="2015年から2026年までの10年間の経緯を時系列で振り返ります。">
+<meta property="og:type" content="article">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;500;700;900&family=Shippori+Mincho:wght@500;700;900&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #f5efe4;
+    --bg-soft: #ede5d3;
+    --bg-card: #fbf7ee;
+    --paper-line: #d9cdb4;
+    --ink: #1f1a14;
+    --ink-soft: #4a4138;
+    --ink-mute: #7a6f5f;
+    --ink-faint: #a89e8a;
+    --accent: #6b2c2c;
+    --accent-soft: #8b4444;
+    --accent-bg: #f0d8d8;
+    --shi-blue: #2d4259;
+    --shi-blue-bg: #dfe5ec;
+    --note-amber: #8a6620;
+    --note-bg: #f3e5c8;
+    --era-2015: #6b8e6e;
+    --era-2022: #5a7a8c;
+    --era-2024: #a07842;
+    --era-2025: #7a3a3a;
+    --era-2026: #4a4860;
+    --shadow: rgba(60, 40, 20, 0.1);
+    --shadow-strong: rgba(60, 40, 20, 0.18);
+    --max-width: 760px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+  body {
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 18px;
+    background: var(--bg);
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 38px, rgba(180,150,100,0.04) 38px, rgba(180,150,100,0.04) 39px),
+      radial-gradient(ellipse at top, var(--bg) 0%, var(--bg-soft) 100%);
+    color: var(--ink);
+    line-height: 2;
+    min-height: 100vh;
+    overflow-x: hidden;
+    font-feature-settings: "palt";
+  }
+
+  /* ===== Progress Bar ===== */
+  .progress {
+    position: fixed; top: 0; left: 0;
+    width: 100%; height: 3px;
+    background: rgba(0,0,0,0.05);
+    z-index: 100;
+  }
+  .progress__fill {
+    height: 100%; width: 0%;
+    background: linear-gradient(90deg, var(--era-2015), var(--era-2022), var(--era-2024), var(--era-2025), var(--era-2026));
+    transition: width 0.1s ease-out;
+  }
+
+  /* ===== Header ===== */
+  .header {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(245, 239, 228, 0.88);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--paper-line);
+    padding: 14px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .header__brand { display: flex; align-items: center; gap: 10px; }
+  .header__brand-mark {
+    width: 32px; height: 32px;
+    background: var(--ink); color: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Shippori Mincho", serif; font-weight: 900; font-size: 18px;
+    border-radius: 2px;
+  }
+  .header__title {
+    font-family: "Shippori Mincho", serif;
+    font-size: 15px; color: var(--ink-soft);
+    letter-spacing: 0.05em; line-height: 1.3;
+  }
+  .header__date {
+    font-family: "Shippori Mincho", serif;
+    font-size: 13px; color: var(--ink-mute); letter-spacing: 0.15em;
+  }
+
+  /* ===== Hero (Editorial Cover) ===== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 24px 120px;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 800px 600px at 15% 20%, rgba(107, 44, 44, 0.08), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 85% 80%, rgba(45, 66, 89, 0.08), transparent 60%),
+      radial-gradient(ellipse 500px 400px at 50% 50%, rgba(160, 120, 66, 0.05), transparent 70%),
+      linear-gradient(170deg, #f5efe4 0%, #ede0c8 50%, #e8dabc 100%);
+    border-bottom: 1px solid var(--paper-line);
+  }
+
+  /* Background grid (paper feel) */
+  .hero__grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(107, 44, 44, 0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(107, 44, 44, 0.025) 1px, transparent 1px);
+    background-size: 80px 80px;
+    opacity: 0;
+    pointer-events: none;
+    animation: hero-grid-in 2s ease-out 0.3s forwards;
+  }
+  @keyframes hero-grid-in { to { opacity: 1; } }
+
+  /* Floating soft blobs */
+  .hero__blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .hero__blob--1 {
+    width: 480px; height: 480px;
+    top: -120px; left: -120px;
+    background: radial-gradient(circle, rgba(107, 44, 44, 0.4), transparent 70%);
+    animation: hero-blob-in 2.5s ease-out 0.5s forwards, hero-blob-1 22s ease-in-out infinite 2.5s;
+  }
+  .hero__blob--2 {
+    width: 560px; height: 560px;
+    bottom: -180px; right: -180px;
+    background: radial-gradient(circle, rgba(45, 66, 89, 0.35), transparent 70%);
+    animation: hero-blob-in 2.5s ease-out 0.8s forwards, hero-blob-2 28s ease-in-out infinite 2.5s;
+  }
+  .hero__blob--3 {
+    width: 360px; height: 360px;
+    top: 50%; left: 65%;
+    background: radial-gradient(circle, rgba(160, 120, 66, 0.25), transparent 70%);
+    animation: hero-blob-in 2.5s ease-out 1.1s forwards, hero-blob-3 20s ease-in-out infinite 2.5s;
+  }
+  @keyframes hero-blob-in { to { opacity: 1; } }
+  @keyframes hero-blob-1 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(80px, 100px) scale(1.1); }
+  }
+  @keyframes hero-blob-2 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(-100px, -80px) scale(0.95); }
+  }
+  @keyframes hero-blob-3 {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    50% { transform: translate(-60px, 60px) scale(1.05); }
+  }
+
+  /* Background giant year typography (decorative) */
+  .hero__bg-years {
+    position: absolute; inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    pointer-events: none;
+    padding: 60px 0;
+    overflow: hidden;
+  }
+  .hero__bg-year {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 900;
+    font-size: clamp(80px, 16vw, 200px);
+    color: rgba(107, 44, 44, 0.05);
+    letter-spacing: -0.04em;
+    line-height: 0.9;
+    white-space: nowrap;
+    opacity: 0;
+    animation: hero-yr-in 1.5s ease-out forwards;
+  }
+  .hero__bg-year--start { align-self: flex-start; padding-left: -2vw; transform: translateX(-10%); animation-delay: 1.6s; }
+  .hero__bg-year--end { align-self: flex-end; padding-right: -2vw; transform: translateX(10%); animation-delay: 1.9s; }
+  @keyframes hero-yr-in { to { opacity: 1; } }
+
+  /* Corner stamp (top right) */
+  .hero__stamp {
+    position: absolute;
+    top: 32px; right: 32px;
+    text-align: right;
+    z-index: 3;
+    opacity: 0;
+    animation: hero-stamp-in 0.8s ease-out 0.4s forwards;
+  }
+  .hero__stamp-date {
+    font-family: "Shippori Mincho", serif;
+    font-size: 14px;
+    color: var(--ink);
+    letter-spacing: 0.2em;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+  .hero__stamp-label {
+    font-family: "Shippori Mincho", serif;
+    font-size: 10px;
+    color: var(--ink-mute);
+    letter-spacing: 0.4em;
+  }
+  @keyframes hero-stamp-in {
+    from { opacity: 0; transform: translateY(-12px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Corner stamp (top left - document number) */
+  .hero__doc {
+    position: absolute;
+    top: 32px; left: 32px;
+    text-align: left;
+    z-index: 3;
+    opacity: 0;
+    animation: hero-stamp-in 0.8s ease-out 0.4s forwards;
+  }
+  .hero__doc-num {
+    font-family: "Shippori Mincho", serif;
+    font-size: 10px;
+    color: var(--ink-mute);
+    letter-spacing: 0.4em;
+    margin-bottom: 4px;
+  }
+  .hero__doc-title {
+    font-family: "Shippori Mincho", serif;
+    font-size: 13px;
+    color: var(--ink);
+    letter-spacing: 0.15em;
+    font-weight: 700;
+  }
+
+  /* Hero content (above bg) */
+  .hero__content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 760px;
+    width: 100%;
+  }
+
+  /* Eyebrow */
+  .hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 36px;
+    opacity: 0;
+    animation: hero-fade-up 1s cubic-bezier(0.22, 1, 0.36, 1) 0.6s forwards;
+  }
+  .hero__eyebrow-line {
+    width: 40px;
+    height: 1px;
+    background: var(--ink-mute);
+  }
+  .hero__eyebrow-text {
+    font-family: "Shippori Mincho", serif;
+    font-size: 11px;
+    color: var(--ink-soft);
+    letter-spacing: 0.45em;
+    font-weight: 700;
+  }
+  @keyframes hero-fade-up {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Title - staggered line reveal */
+  .hero__title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 900;
+    font-size: clamp(26px, 6.2vw, 46px);
+    line-height: 1.5;
+    color: var(--ink);
+    margin-bottom: 16px;
+    letter-spacing: 0.04em;
+  }
+  .hero__title-line {
+    display: block;
+    opacity: 0;
+    transform: translateY(28px);
+    animation: hero-line-in 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  .hero__title-line:nth-child(1) { animation-delay: 0.9s; }
+  .hero__title-line:nth-child(2) { animation-delay: 1.1s; }
+  .hero__title-line:nth-child(3) { animation-delay: 1.3s; }
+  .hero__title-line:nth-child(4) { animation-delay: 1.5s; }
+  @keyframes hero-line-in {
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Decorative seal */
+  .hero__seal {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 84px;
+    height: 84px;
+    background: linear-gradient(135deg, var(--accent) 0%, #8b3a3a 100%);
+    color: white;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 900;
+    font-size: 38px;
+    border-radius: 8px;
+    margin: 32px 0 28px;
+    transform: rotate(-4deg) scale(0);
+    opacity: 0;
+    animation: hero-seal-in 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) 1.8s forwards;
+    box-shadow: 0 10px 36px rgba(107, 44, 44, 0.35), inset 0 0 0 2px rgba(255,255,255,0.15);
+    letter-spacing: 0;
+  }
+  .hero__seal::before {
+    content: "";
+    position: absolute;
+    inset: -5px;
+    border: 1.5px solid var(--accent);
+    border-radius: 11px;
+    opacity: 0.4;
+  }
+  .hero__seal::after {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 4px;
+  }
+  @keyframes hero-seal-in {
+    to { opacity: 1; transform: rotate(-4deg) scale(1); }
+  }
+
+  /* Amount with count-up */
+  .hero__amount-wrap {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 6px;
+    margin: 16px 0 36px;
+    opacity: 0;
+    animation: hero-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) 2.0s forwards;
+  }
+  .hero__amount-currency {
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(28px, 7vw, 50px);
+    color: var(--accent);
+    font-weight: 700;
+    line-height: 1;
+  }
+  .hero__amount-number {
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(64px, 16vw, 124px);
+    color: var(--accent);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    text-shadow: 0 4px 32px rgba(107, 44, 44, 0.25);
+    min-width: 2ch;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+  }
+  .hero__amount-unit {
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(20px, 5vw, 34px);
+    color: var(--ink-soft);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  /* Years range */
+  .hero__years {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 24px;
+    background: rgba(255,255,255,0.5);
+    border: 1px solid rgba(217, 205, 180, 0.6);
+    border-radius: 100px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    opacity: 0;
+    animation: hero-fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) 2.3s forwards;
+    margin-bottom: 12px;
+  }
+  .hero__year-start, .hero__year-end {
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(18px, 3.5vw, 24px);
+    font-weight: 900;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+    line-height: 1;
+  }
+  .hero__year-arrow {
+    display: inline-block;
+    width: 32px;
+    height: 1px;
+    background: var(--ink-mute);
+    position: relative;
+  }
+  .hero__year-arrow::after {
+    content: "";
+    position: absolute;
+    right: -1px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    border-right: 1px solid var(--ink-mute);
+    border-top: 1px solid var(--ink-mute);
+    rotate: 45deg;
+  }
+  .hero__year-duration {
+    font-family: "Shippori Mincho", serif;
+    font-size: 12px;
+    color: var(--ink-mute);
+    letter-spacing: 0.25em;
+    padding-left: 14px;
+    border-left: 1px solid var(--ink-faint);
+    line-height: 1;
+  }
+
+  /* Scroll indicator */
+  .hero__scroll {
+    position: absolute;
+    bottom: 36px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    z-index: 2;
+    opacity: 0;
+    animation: hero-fade-up 0.9s ease-out 2.6s forwards;
+  }
+  .hero__scroll-text {
+    font-family: "Shippori Mincho", serif;
+    font-size: 10px;
+    color: var(--ink-mute);
+    letter-spacing: 0.4em;
+    font-weight: 700;
+  }
+  .hero__scroll-line {
+    width: 1px;
+    height: 40px;
+    background: rgba(74, 65, 56, 0.2);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero__scroll-line::after {
+    content: "";
+    position: absolute;
+    top: -40%;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to bottom, transparent, var(--accent));
+    animation: hero-scroll-dot 2.2s ease-in-out infinite;
+  }
+  @keyframes hero-scroll-dot {
+    0% { top: -40%; }
+    100% { top: 100%; }
+  }
+
+  /* ===== Container ===== */
+  .container { max-width: var(--max-width); margin: 0 auto; padding: 0 20px; }
+
+  /* ===== Section Divider ===== */
+  .section-divider {
+    padding: 80px 24px 40px;
+    text-align: center;
+  }
+  .section-divider__ornament {
+    font-family: "Shippori Mincho", serif;
+    font-size: 14px;
+    color: var(--ink-mute);
+    letter-spacing: 0.4em;
+    margin-bottom: 20px;
+  }
+  .section-divider__sub {
+    font-family: "Shippori Mincho", serif;
+    font-size: 13px;
+    letter-spacing: 0.5em;
+    color: var(--ink-mute);
+    margin-bottom: 12px;
+  }
+  .section-divider__main {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: clamp(24px, 5vw, 32px);
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .section-divider__line {
+    width: 40px; height: 2px;
+    background: var(--accent);
+    margin: 0 auto 20px;
+  }
+  .section-divider__desc {
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 460px;
+    margin: 0 auto;
+    line-height: 2;
+  }
+
+  /* ===== Preface (前書き) ===== */
+  .preface {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 70px 20px 30px;
+    position: relative;
+  }
+  .preface__paper {
+    background:
+      linear-gradient(180deg, #fffdf7 0%, #faf5ea 100%);
+    border: 1px solid var(--paper-line);
+    border-radius: 10px;
+    padding: 48px 36px 40px;
+    box-shadow: 0 12px 40px rgba(60, 40, 20, 0.12);
+    position: relative;
+  }
+  .preface__paper::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 1px solid rgba(217, 205, 180, 0.55);
+    border-radius: 4px;
+    pointer-events: none;
+  }
+  /* Decorative corner mark */
+  .preface__corner {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    width: 28px;
+    height: 28px;
+    border-top: 2px solid var(--accent);
+    border-left: 2px solid var(--accent);
+    opacity: 0.4;
+  }
+  .preface__corner--br {
+    top: auto; left: auto;
+    bottom: 18px; right: 18px;
+    border-top: none; border-left: none;
+    border-bottom: 2px solid var(--accent);
+    border-right: 2px solid var(--accent);
+  }
+
+  .preface__title-wrap {
+    text-align: center;
+    margin-bottom: 36px;
+    padding-bottom: 24px;
+    border-bottom: 1px dashed var(--paper-line);
+    position: relative;
+    z-index: 1;
+  }
+  .preface__label {
+    display: inline-block;
+    font-family: "Shippori Mincho", serif;
+    font-size: 12px;
+    letter-spacing: 0.5em;
+    color: var(--accent);
+    padding: 4px 14px 4px 18px;
+    background: var(--accent-bg);
+    border-radius: 3px;
+    margin-bottom: 18px;
+    font-weight: 700;
+  }
+  .preface__heading {
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(22px, 5.5vw, 30px);
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.15em;
+    line-height: 1.5;
+  }
+
+  .preface__body {
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px;
+    line-height: 2.3;
+    color: var(--ink);
+    position: relative;
+    z-index: 1;
+  }
+  .preface__body p {
+    margin-bottom: 1.5em;
+    text-indent: 1em;
+  }
+  .preface__body p:last-child {
+    margin-bottom: 0;
+  }
+  .preface__body--intro {
+    font-weight: 700;
+    color: var(--ink);
+    text-indent: 0 !important;
+    padding-left: 12px;
+    border-left: 3px solid var(--accent);
+    margin-bottom: 2em !important;
+  }
+
+  .preface__signature {
+    text-align: right;
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px dashed var(--paper-line);
+    font-family: "Shippori Mincho", serif;
+    color: var(--ink-soft);
+    position: relative;
+    z-index: 1;
+  }
+  .preface__signature-label {
+    font-size: 14px;
+    letter-spacing: 0.2em;
+    margin-bottom: 6px;
+  }
+  .preface__signature-name {
+    font-family: "Shippori Mincho", serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: 0.4em;
+  }
+  .preface__signature-mark {
+    display: inline-block;
+    margin-left: 8px;
+    width: 38px;
+    height: 38px;
+    background: var(--accent);
+    color: white;
+    border-radius: 6px;
+    line-height: 38px;
+    text-align: center;
+    font-weight: 900;
+    font-size: 18px;
+    transform: rotate(-4deg);
+    vertical-align: middle;
+    box-shadow: 0 2px 8px rgba(107, 44, 44, 0.25);
+  }
+  .preface__end {
+    text-align: right;
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--ink-mute);
+    letter-spacing: 0.3em;
+  }
+
+  @media (max-width: 600px) {
+    .preface { padding: 50px 14px 20px; }
+    .preface__paper { padding: 32px 22px 28px; border-radius: 8px; }
+    .preface__paper::before { inset: 6px; }
+    .preface__corner { width: 22px; height: 22px; top: 12px; left: 12px; }
+    .preface__corner--br { bottom: 12px; right: 12px; top: auto; left: auto; }
+    .preface__body { font-size: 18px; line-height: 2.1; }
+    .preface__body p { text-indent: 1em; }
+  }
+
+  /* ===== Manga Cover (表紙) ===== */
+  .manga-cover {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 30px 20px 20px;
+    position: relative;
+  }
+  .manga-cover__inner {
+    position: relative;
+  }
+  .manga-cover__badge {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--accent);
+    color: #fff;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.4em;
+    padding: 6px 18px 6px 22px;
+    border-radius: 100px;
+    box-shadow: 0 4px 14px rgba(107, 44, 44, 0.3);
+    z-index: 3;
+    white-space: nowrap;
+  }
+  .manga-cover__image-wrap {
+    background: #fff;
+    box-shadow: 0 8px 36px rgba(60, 40, 20, 0.18);
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto;
+    border-radius: 6px;
+    border: 1px solid var(--paper-line);
+  }
+  .manga-cover__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .manga-cover__caption {
+    text-align: center;
+    margin-top: 18px;
+    font-family: "Shippori Mincho", serif;
+    font-size: 14px;
+    color: var(--ink-mute);
+    letter-spacing: 0.3em;
+  }
+  /* Placeholder if cover not uploaded yet */
+  .manga-cover__image-wrap--placeholder {
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(135deg, #f8f3e6 0%, #ebe2cc 100%);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column;
+    color: var(--ink-mute);
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px; padding: 40px;
+    text-align: center; line-height: 2;
+  }
+  .manga-cover__image-wrap--placeholder::before {
+    content: "📖"; font-size: 56px; margin-bottom: 20px; opacity: 0.4;
+  }
+
+  /* ===== Manga Chapters ===== */
+  .chapters { max-width: var(--max-width); margin: 0 auto; }
+  .chapter {
+    padding: 70px 0 40px;
+    border-bottom: 1px dashed var(--paper-line);
+  }
+  .chapter:last-child { border-bottom: none; }
+  .chapter__label {
+    text-align: center;
+    font-family: "Shippori Mincho", serif;
+    font-size: 13px; letter-spacing: 0.4em;
+    color: var(--ink-mute); margin-bottom: 12px;
+  }
+  .chapter__title {
+    text-align: center;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: clamp(22px, 5vw, 30px);
+    color: var(--ink);
+    margin-bottom: 8px; line-height: 1.4;
+    padding: 0 20px;
+  }
+  .chapter__date {
+    text-align: center;
+    font-family: "Shippori Mincho", serif;
+    font-size: 15px; color: var(--accent);
+    margin-bottom: 36px; letter-spacing: 0.1em;
+  }
+  .chapter__image-wrap {
+    background: #fff;
+    box-shadow: 0 4px 24px var(--shadow);
+    overflow: hidden;
+    position: relative;
+    margin: 0 auto;
+    border-radius: 4px;
+  }
+  .chapter__image { display: block; width: 100%; height: auto; }
+  .chapter__image-wrap--placeholder {
+    aspect-ratio: 3 / 5;
+    background: linear-gradient(135deg, #f8f3e6 0%, #ebe2cc 100%);
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column;
+    color: var(--ink-mute);
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px; padding: 40px;
+    text-align: center; line-height: 2;
+  }
+  .chapter__image-wrap--placeholder::before {
+    content: "📖"; font-size: 48px; margin-bottom: 20px; opacity: 0.4;
+  }
+
+  /* ===== Intro ===== */
+  .intro { padding: 60px 0 30px; }
+  .intro__text {
+    font-family: "Shippori Mincho", serif;
+    font-size: 19px; line-height: 2.2;
+    color: var(--ink-soft);
+    text-align: center;
+    padding: 32px 24px;
+    background: var(--bg-card);
+    border-radius: 4px;
+    border-left: 3px solid var(--accent);
+    box-shadow: 0 2px 12px var(--shadow);
+  }
+
+  /* ===== Section Title (small) ===== */
+  .section-title { text-align: center; margin: 70px 0 40px; }
+  .section-title__sub {
+    font-family: "Shippori Mincho", serif;
+    font-size: 13px; letter-spacing: 0.5em;
+    color: var(--ink-mute); margin-bottom: 12px;
+  }
+  .section-title__main {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: clamp(22px, 5vw, 30px);
+    color: var(--ink); margin-bottom: 16px;
+  }
+  .section-title__line { width: 40px; height: 2px; background: var(--accent); margin: 0 auto; }
+
+  /* ===== Cast ===== */
+  .cast { padding: 30px 0 60px; }
+  .cast__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px;
+  }
+  .cast__card {
+    background: var(--bg-card);
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    padding: 18px 18px 16px;
+    display: flex; align-items: flex-start; gap: 14px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .cast__card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px var(--shadow);
+  }
+  .cast__avatar {
+    width: 52px; height: 52px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 22px;
+    color: white; flex-shrink: 0;
+  }
+  .cast__avatar--main { background: var(--accent); }
+  .cast__avatar--shizu { background: var(--era-2025); }
+  .cast__avatar--family { background: var(--era-2015); }
+  .cast__avatar--rel { background: var(--era-2022); }
+  .cast__avatar--other { background: var(--era-2024); }
+  .cast__name {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 18px;
+    color: var(--ink); line-height: 1.4; margin-bottom: 2px;
+  }
+  .cast__role { font-size: 15px; color: var(--ink-mute); line-height: 1.7; }
+
+  /* ===== Money Flow ===== */
+  .money-flow {
+    background: var(--bg-card);
+    border-radius: 8px;
+    padding: 28px 20px;
+    border: 1px solid var(--paper-line);
+    margin: 30px 0;
+  }
+  .money-flow__title {
+    font-family: "Shippori Mincho", serif;
+    text-align: center; font-size: 16px;
+    color: var(--ink-mute); letter-spacing: 0.2em;
+    margin-bottom: 24px;
+  }
+  .money-flow__chain {
+    display: flex; flex-direction: column; gap: 8px; align-items: center;
+  }
+  .money-flow__node {
+    background: white;
+    border: 2px solid var(--paper-line);
+    border-radius: 6px;
+    padding: 12px 18px;
+    text-align: center;
+    min-width: 220px;
+    box-shadow: 0 2px 8px var(--shadow);
+  }
+  .money-flow__node--start { border-color: var(--era-2015); }
+  .money-flow__node--mid { border-color: var(--era-2022); }
+  .money-flow__node--end { border-color: var(--accent); background: var(--accent-bg); }
+  .money-flow__node-label {
+    font-size: 13px; color: var(--ink-mute);
+    letter-spacing: 0.1em; margin-bottom: 4px;
+  }
+  .money-flow__node-name {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 18px; color: var(--ink);
+  }
+  .money-flow__arrow {
+    width: 2px; height: 24px;
+    background: var(--ink-faint); position: relative;
+  }
+  .money-flow__arrow::after {
+    content: ""; position: absolute; bottom: -2px; left: 50%;
+    transform: translateX(-50%);
+    width: 0; height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 8px solid var(--ink-faint);
+  }
+  .money-flow__amount {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; color: var(--accent);
+    font-size: 15px; margin-top: 4px;
+  }
+
+  /* ===== Timeline ===== */
+  .timeline { position: relative; padding: 30px 0 60px; }
+  .timeline::before {
+    content: ""; position: absolute;
+    left: 28px; top: 0; bottom: 0; width: 2px;
+    background: linear-gradient(to bottom,
+      transparent 0%,
+      var(--era-2015) 8%,
+      var(--era-2022) 25%,
+      var(--era-2024) 45%,
+      var(--era-2025) 65%,
+      var(--era-2026) 90%,
+      transparent 100%);
+  }
+
+  .era-marker { position: relative; padding: 30px 0 20px 70px; margin-top: 20px; }
+  .era-marker__badge {
+    position: absolute; left: 0; top: 30px;
+    width: 58px; height: 58px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    border: 3px solid var(--era-2015);
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 900; font-size: 18px;
+    color: var(--era-2015);
+    z-index: 2;
+    box-shadow: 0 4px 16px var(--shadow);
+  }
+  .era-marker--2022 .era-marker__badge { border-color: var(--era-2022); color: var(--era-2022); }
+  .era-marker--2024 .era-marker__badge { border-color: var(--era-2024); color: var(--era-2024); }
+  .era-marker--2025 .era-marker__badge { border-color: var(--era-2025); color: var(--era-2025); }
+  .era-marker--2026 .era-marker__badge { border-color: var(--era-2026); color: var(--era-2026); }
+
+  .era-marker__title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 22px;
+    color: var(--ink); margin-bottom: 4px;
+  }
+  .era-marker__sub { font-size: 14px; color: var(--ink-mute); letter-spacing: 0.1em; }
+
+  .event { position: relative; padding-left: 70px; margin-bottom: 36px; }
+  .event__dot {
+    position: absolute;
+    left: 22px; top: 24px;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 3px solid var(--era-2015);
+    z-index: 2;
+    transform: scale(0);
+    transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) 0.2s;
+  }
+  .event--2022 .event__dot { border-color: var(--era-2022); }
+  .event--2024 .event__dot { border-color: var(--era-2024); }
+  .event--2025 .event__dot { border-color: var(--era-2025); }
+  .event--2026 .event__dot { border-color: var(--era-2026); }
+  .fade-in.is-visible .event__dot { transform: scale(1); }
+
+  .event__card {
+    background: var(--bg-card);
+    border-radius: 8px;
+    padding: 20px 22px;
+    box-shadow: 0 2px 12px var(--shadow);
+    border-left: 3px solid var(--era-2015);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .event--2022 .event__card { border-left-color: var(--era-2022); }
+  .event--2024 .event__card { border-left-color: var(--era-2024); }
+  .event--2025 .event__card { border-left-color: var(--era-2025); }
+  .event--2026 .event__card { border-left-color: var(--era-2026); }
+  .event__card:hover {
+    transform: translateX(2px);
+    box-shadow: 0 4px 20px var(--shadow-strong);
+  }
+
+  .event__header {
+    display: flex; align-items: center; gap: 10px;
+    margin-bottom: 12px; padding-bottom: 12px;
+    border-bottom: 1px dashed var(--paper-line);
+  }
+  .event__icon {
+    width: 40px; height: 40px; border-radius: 50%;
+    background: var(--bg-soft);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .event__icon svg { width: 22px; height: 22px; color: var(--ink-soft); }
+  .event__date {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 18px; color: var(--ink);
+  }
+  .event__date-note { font-size: 13px; color: var(--ink-mute); margin-left: 6px; }
+  .event__title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 18px;
+    color: var(--ink); margin-bottom: 12px; line-height: 1.7;
+  }
+  .event__text {
+    font-size: 18px; line-height: 2.1;
+    color: var(--ink-soft); margin-bottom: 12px;
+  }
+  .event__text:last-child { margin-bottom: 0; }
+
+  /* ===== Quote ===== */
+  .quote {
+    margin: 14px 0;
+    padding: 16px 18px 16px 20px;
+    background: white;
+    border-radius: 6px;
+    border-left: 4px solid var(--accent);
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px; line-height: 2.1;
+    color: var(--ink);
+    position: relative;
+    box-shadow: 0 1px 4px var(--shadow);
+  }
+  .quote::before {
+    content: "「"; position: absolute; top: 8px; left: 6px;
+    font-size: 22px; color: var(--accent); font-weight: 700; opacity: 0.5;
+  }
+  .quote__speaker {
+    display: block;
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 13px; color: var(--accent);
+    letter-spacing: 0.15em; margin-bottom: 6px; font-weight: 700;
+  }
+  .quote--me {
+    border-left-color: var(--shi-blue);
+    background: var(--shi-blue-bg);
+  }
+  .quote--me::before { color: var(--shi-blue); }
+  .quote--me .quote__speaker { color: var(--shi-blue); }
+
+  /* ===== Note (※) ===== */
+  .note {
+    margin: 14px 0;
+    padding: 14px 16px 14px 50px;
+    background: var(--note-bg);
+    border-radius: 6px;
+    font-size: 18px; line-height: 2;
+    color: var(--ink-soft);
+    position: relative;
+  }
+  .note::before {
+    content: "※"; position: absolute;
+    left: 18px; top: 14px;
+    font-size: 20px; color: var(--note-amber); font-weight: 700;
+  }
+
+  /* ===== 私見 ===== */
+  .shiken {
+    margin: 18px 0;
+    padding: 18px 20px 18px 60px;
+    background: var(--shi-blue-bg);
+    border-radius: 6px;
+    border: 1px dashed var(--shi-blue);
+    position: relative;
+  }
+  .shiken::before {
+    content: "💭"; position: absolute;
+    left: 18px; top: 16px; font-size: 22px;
+  }
+  .shiken__label {
+    display: inline-block;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 14px;
+    color: var(--shi-blue);
+    letter-spacing: 0.2em; margin-bottom: 6px;
+    padding: 2px 10px; background: white; border-radius: 3px;
+  }
+  .shiken__text {
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px; line-height: 2.1; color: var(--ink);
+  }
+
+  /* ===== 補足説明 ===== */
+  .supplement {
+    margin: 50px 0;
+    padding: 36px 24px;
+    background: var(--bg-card);
+    border-radius: 10px;
+    border-top: 4px solid var(--note-amber);
+    box-shadow: 0 4px 20px var(--shadow);
+  }
+  .supplement__title { text-align: center; margin-bottom: 32px; }
+  .supplement__title-sub {
+    font-size: 13px; letter-spacing: 0.4em;
+    color: var(--ink-mute); margin-bottom: 8px;
+  }
+  .supplement__title-main {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 24px;
+    color: var(--note-amber); letter-spacing: 0.1em;
+  }
+  .supplement__item {
+    margin-bottom: 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px dashed var(--paper-line);
+  }
+  .supplement__item:last-child {
+    margin-bottom: 0; padding-bottom: 0; border-bottom: none;
+  }
+  .supplement__q {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700; font-size: 18px;
+    color: var(--ink);
+    margin-bottom: 14px; padding-left: 24px;
+    position: relative; line-height: 1.8;
+  }
+  .supplement__q::before {
+    content: "・"; position: absolute; left: 0; top: 0;
+    color: var(--note-amber); font-weight: 700; font-size: 22px;
+  }
+  .supplement__a {
+    font-size: 18px; line-height: 2.1;
+    color: var(--ink-soft);
+    padding-left: 24px; position: relative;
+  }
+  .supplement__arrow { color: var(--note-amber); font-weight: 700; margin-right: 4px; }
+
+  /* ===== Closing ===== */
+  .closing {
+    padding: 80px 24px;
+    text-align: center;
+    background: linear-gradient(to bottom, transparent, var(--bg-soft));
+    border-top: 1px solid var(--paper-line);
+    margin-top: 60px;
+  }
+  .closing__seal {
+    display: inline-block;
+    font-family: "Shippori Mincho", serif;
+    font-size: 15px; letter-spacing: 0.5em;
+    color: var(--ink-mute);
+    margin-bottom: 24px;
+    padding: 8px 24px;
+    border: 1px solid var(--paper-line);
+    border-radius: 2px;
+  }
+  .closing__text {
+    font-family: "Shippori Mincho", serif;
+    font-size: 18px; color: var(--ink-soft);
+    line-height: 2.3;
+    max-width: 560px; margin: 0 auto 32px;
+  }
+  .closing__signature {
+    font-family: "Shippori Mincho", serif;
+    font-size: 15px; color: var(--ink-mute);
+    letter-spacing: 0.2em; margin-top: 24px;
+  }
+
+  /* ===== Fade-in ===== */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s ease-out, transform 0.9s ease-out;
+  }
+  .fade-in.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== Hamburger Menu Button (in header) ===== */
+  .menu-btn {
+    width: 48px;
+    height: 48px;
+    background: transparent;
+    border: 1px solid var(--paper-line);
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    padding: 0;
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .menu-btn:hover { background: var(--bg-soft); border-color: var(--ink-mute); }
+  .menu-btn:active { transform: scale(0.96); }
+  .menu-btn span {
+    display: block;
+    width: 22px;
+    height: 2px;
+    background: var(--ink);
+    border-radius: 1px;
+    transition: transform 0.3s, opacity 0.3s;
+  }
+  .menu-btn.is-active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+  .menu-btn.is-active span:nth-child(2) { opacity: 0; }
+  .menu-btn.is-active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+  .menu-btn__label {
+    font-family: "Shippori Mincho", serif;
+    font-size: 10px;
+    color: var(--ink-mute);
+    margin-top: 4px;
+    letter-spacing: 0.1em;
+  }
+
+  /* ===== Menu Overlay ===== */
+  .menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(31, 26, 20, 0.6);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    z-index: 200;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    display: flex;
+    justify-content: flex-end;
+    align-items: stretch;
+  }
+  .menu-overlay.is-open {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .menu-panel {
+    background: var(--bg);
+    width: 100%;
+    max-width: 420px;
+    height: 100%;
+    overflow-y: auto;
+    padding: 28px 24px 60px;
+    box-shadow: -8px 0 32px rgba(0,0,0,0.2);
+    transform: translateX(40px);
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .menu-overlay.is-open .menu-panel { transform: translateX(0); }
+
+  .menu-panel__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--paper-line);
+  }
+  .menu-panel__title {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--ink);
+    letter-spacing: 0.3em;
+  }
+  .menu-panel__close {
+    width: 40px; height: 40px;
+    background: transparent;
+    border: 1px solid var(--paper-line);
+    border-radius: 4px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--ink-soft);
+    font-size: 22px;
+    line-height: 1;
+    font-family: serif;
+    transition: background 0.2s;
+  }
+  .menu-panel__close:hover { background: var(--bg-soft); }
+
+  .menu-section {
+    margin-bottom: 24px;
+  }
+  .menu-section__label {
+    font-family: "Shippori Mincho", serif;
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 0.3em;
+    padding: 6px 12px;
+    background: var(--accent-bg);
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 12px;
+    font-weight: 700;
+  }
+  .menu-section--detail .menu-section__label {
+    color: var(--note-amber);
+    background: var(--note-bg);
+  }
+
+  .menu-list { list-style: none; }
+  .menu-list__item {
+    border-bottom: 1px dashed var(--paper-line);
+  }
+  .menu-list__item:last-child { border-bottom: none; }
+
+  .menu-list__link {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 8px;
+    text-decoration: none;
+    color: var(--ink);
+    transition: padding 0.2s, background 0.2s;
+    border-radius: 4px;
+  }
+  .menu-list__link:hover, .menu-list__link:active {
+    background: var(--bg-card);
+    padding-left: 16px;
+  }
+  .menu-list__num {
+    flex-shrink: 0;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--bg-card);
+    border: 2px solid var(--era-2015);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--era-2015);
+  }
+  .menu-list__item--2022 .menu-list__num { border-color: var(--era-2022); color: var(--era-2022); }
+  .menu-list__item--2024 .menu-list__num { border-color: var(--era-2024); color: var(--era-2024); }
+  .menu-list__item--2025 .menu-list__num { border-color: var(--era-2025); color: var(--era-2025); }
+  .menu-list__item--note .menu-list__num { border-color: var(--note-amber); color: var(--note-amber); background: var(--note-bg); }
+  .menu-list__item--manga .menu-list__num { border-color: var(--accent); color: var(--accent); }
+  .menu-list__item--top .menu-list__num { border-color: var(--ink); color: var(--ink); }
+
+  .menu-list__content { flex: 1; min-width: 0; }
+  .menu-list__name {
+    font-family: "Shippori Mincho", serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--ink);
+    line-height: 1.4;
+  }
+  .menu-list__date {
+    font-size: 14px;
+    color: var(--ink-mute);
+    margin-top: 3px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ===== Back to Top Button ===== */
+  .to-top {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--bg);
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.3s, visibility 0.3s, transform 0.3s;
+    z-index: 40;
+    gap: 1px;
+  }
+  .to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+  .to-top:hover {
+    background: var(--accent);
+    transform: translateY(-2px);
+  }
+  .to-top__arrow {
+    font-size: 18px;
+    line-height: 1;
+    font-weight: 700;
+  }
+  .to-top__label {
+    font-family: "Shippori Mincho", serif;
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    line-height: 1;
+  }
+
+  /* ===== Mobile ===== */
+  @media (max-width: 600px) {
+    body { font-size: 18px; }
+    .header { padding: 10px 16px; }
+    .header__brand-mark { width: 30px; height: 30px; font-size: 18px; }
+    .header__title { font-size: 18px; }
+    .header__date { font-size: 18px; }
+    .hero { padding: 80px 20px 100px; min-height: 90vh; }
+    .hero__stamp { top: 16px; right: 16px; }
+    .hero__stamp-date { font-size: 18px; }
+    .hero__stamp-label { font-size: 18px; }
+    .hero__doc { top: 16px; left: 16px; }
+    .hero__doc-num { font-size: 18px; }
+    .hero__doc-title { font-size: 18px; }
+    .hero__seal { width: 70px; height: 70px; font-size: 32px; }
+    .hero__years { padding: 10px 18px; gap: 10px; }
+    .hero__year-arrow { width: 24px; }
+    .hero__year-duration { font-size: 18px; padding-left: 10px; }
+    .hero__scroll { bottom: 20px; }
+    .timeline::before { left: 22px; }
+    .era-marker { padding-left: 60px; }
+    .era-marker__badge { width: 50px; height: 50px; font-size: 18px; }
+    .event { padding-left: 60px; }
+    .event__dot { left: 16px; }
+    .event__card { padding: 18px; }
+    .event__icon { width: 36px; height: 36px; }
+    .event__icon svg { width: 20px; height: 20px; }
+    .supplement { padding: 28px 18px; }
+    .menu-btn { width: 44px; height: 44px; }
+    .menu-panel { padding: 20px 18px 60px; }
+    .menu-panel__title { font-size: 18px; }
+    .to-top { bottom: 18px; right: 18px; width: 52px; height: 52px; }
+  }
+</style>
+</head>
+<body id="top">
+
+<!-- Progress -->
+<div class="progress" aria-hidden="true">
+  <div class="progress__fill" id="progressFill"></div>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="header__brand">
+    <div class="header__brand-mark">経</div>
+    <div>
+      <div class="header__title">保険金1000万円・受取の経緯</div>
+      <div class="header__date">記録：2026年5月11日</div>
+    </div>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="メニューを開く" aria-expanded="false">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</header>
+
+<!-- ============================== -->
+<!-- HERO (Editorial Cover)          -->
+<!-- ============================== -->
+<section class="hero">
+  <!-- Background layers -->
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__blob hero__blob--1" aria-hidden="true"></div>
+  <div class="hero__blob hero__blob--2" aria-hidden="true"></div>
+  <div class="hero__blob hero__blob--3" aria-hidden="true"></div>
+  <div class="hero__bg-years" aria-hidden="true">
+    <div class="hero__bg-year hero__bg-year--start">2015</div>
+    <div class="hero__bg-year hero__bg-year--end">2026</div>
+  </div>
+
+  <!-- Corner markers -->
+  <div class="hero__doc">
+    <div class="hero__doc-num">N o . 0 1</div>
+    <div class="hero__doc-title">保険金 受取 記録</div>
+  </div>
+  <div class="hero__stamp">
+    <div class="hero__stamp-date">2 0 2 6 . 0 5 . 1 1</div>
+    <div class="hero__stamp-label">記 録 日</div>
+  </div>
+
+  <!-- Main content -->
+  <div class="hero__content">
+
+    <div class="hero__eyebrow">
+      <span class="hero__eyebrow-line"></span>
+      <span class="hero__eyebrow-text">A　D O C U M E N T A R Y　R E C O R D</span>
+      <span class="hero__eyebrow-line"></span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__title-line">1000万円の養老保険</span>
+      <span class="hero__title-line">を受取るにいたった</span>
+      <span class="hero__title-line">経 緯 の 説 明</span>
+    </h1>
+
+    <div class="hero__seal" aria-label="経の印">経</div>
+
+    <div class="hero__amount-wrap">
+      <span class="hero__amount-currency">¥</span>
+      <span class="hero__amount-number" id="amountNumber" data-target="1000">0</span>
+      <span class="hero__amount-unit">万円</span>
+    </div>
+
+    <div class="hero__years">
+      <span class="hero__year-start">2015</span>
+      <span class="hero__year-arrow"></span>
+      <span class="hero__year-end">2026</span>
+      <span class="hero__year-duration">約 10 年 間 の 記 録</span>
+    </div>
+
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="hero__scroll">
+    <div class="hero__scroll-text">S C R O L L</div>
+    <div class="hero__scroll-line"></div>
+  </div>
+</section>
+
+<!-- ============================== -->
+<!-- 前書き (相続人のみなさまへ)      -->
+<!-- ============================== -->
+<section class="preface fade-in" id="preface">
+  <div class="preface__paper">
+    <div class="preface__corner" aria-hidden="true"></div>
+    <div class="preface__corner preface__corner--br" aria-hidden="true"></div>
+
+    <div class="preface__title-wrap">
+      <div class="preface__label">前　書　き</div>
+      <h2 class="preface__heading">相続人のみなさまへ</h2>
+    </div>
+
+    <div class="preface__body">
+      <p class="preface__body--intro">
+        私、諸藤千草の息子、三男の仁昭といいます。
+      </p>
+      <p>
+        今回の保険金受け取りにいたる経緯を兄譲と一緒に文章でまとめ、あきこさんの温かい申し出から漫画仕立てで分かりやすくしていただきました。
+      </p>
+      <p>
+        これまで、相続人のお一人お一人にお会いし、ご説明しご理解を得られるべく進めていければと思い、すでに何人かの相続人の方々とお会いしてきました。
+      </p>
+      <p>
+        その過程で、母の病状説明のためにとしふみ兄さんにお会いしたときに、このままだと仁昭は横領罪になると忠告また心配もされました。ただ、全体ラインで利文兄さんが保険のことに触れられたことで、事情をご存知でない相続人の方々の誤解のなきよう、時前にことの経緯をお伝えしておいた方がいいのではないかと思い、文章と漫画を作成させていただきました。
+      </p>
+      <p>
+        ご一読いただきご理解いただければ大変有難く存じます。
+      </p>
+    </div>
+
+    <div class="preface__signature">
+      <div class="preface__signature-label">諸藤家 三男</div>
+      <div class="preface__signature-name">
+        仁　昭<span class="preface__signature-mark">仁</span>
+      </div>
+    </div>
+    <div class="preface__end">— 以　上 —</div>
+  </div>
+</section>
+
+<!-- ============================== -->
+<!-- 漫画セクション                   -->
+<!-- ============================== -->
+<div class="section-divider">
+  <div class="section-divider__ornament">◇　第　一　部　◇</div>
+  <div class="section-divider__sub">M A N G A</div>
+  <div class="section-divider__main">漫画で読む</div>
+  <div class="section-divider__line"></div>
+  <p class="section-divider__desc">
+    まずは10年間の出来事を、<br>全6章の漫画でご覧ください。
+  </p>
+</div>
+
+<!-- Manga Cover -->
+<div class="manga-cover fade-in" id="manga-cover">
+  <div class="manga-cover__inner">
+    <div class="manga-cover__badge">C O V E R</div>
+    <div class="manga-cover__image-wrap">
+      <img class="manga-cover__image"
+           src="images/cover.webp"
+           alt="漫画 表紙 — 1000万円の保険金 受取の経緯"
+           onerror="this.parentElement.classList.add('manga-cover__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += 'カバー画像は<br>images/cover.webp<br>に配置してください';">
+    </div>
+  </div>
+  <div class="manga-cover__caption">— 表 紙 —</div>
+</div>
+
+<main class="chapters">
+
+  <section class="chapter fade-in" id="ch1">
+    <div class="chapter__label">第 一 章</div>
+    <h2 class="chapter__title">保険のはじまり</h2>
+    <div class="chapter__date">2015年6月 — 7月</div>
+    <div class="chapter__image-wrap">
+      <img class="chapter__image"
+           src="images/ch01-hajimari.webp"
+           alt="第1章 保険のはじまり"
+           loading="lazy"
+           onerror="this.parentElement.classList.add('chapter__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += '第1章の画像は<br>images/ch01-hajimari.webp<br>に配置してください';">
+    </div>
+  </section>
+
+  <section class="chapter fade-in" id="ch2">
+    <div class="chapter__label">第 二 章</div>
+    <h2 class="chapter__title">名義変更</h2>
+    <div class="chapter__date">2022年5月</div>
+    <div class="chapter__image-wrap">
+      <img class="chapter__image"
+           src="images/ch02-meigi-henkou.webp"
+           alt="第2章 名義変更"
+           loading="lazy"
+           onerror="this.parentElement.classList.add('chapter__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += '第2章の画像は<br>images/ch02-meigi-henkou.webp<br>に配置してください';">
+    </div>
+  </section>
+
+  <section class="chapter fade-in" id="ch3">
+    <div class="chapter__label">第 三 章</div>
+    <h2 class="chapter__title">誤解の発生</h2>
+    <div class="chapter__date">2024年9月 — 10月</div>
+    <div class="chapter__image-wrap">
+      <img class="chapter__image"
+           src="images/ch03-gokai.webp"
+           alt="第3章 誤解の発生"
+           loading="lazy"
+           onerror="this.parentElement.classList.add('chapter__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += '第3章の画像は<br>images/ch03-gokai.webp<br>に配置してください';">
+    </div>
+  </section>
+
+  <section class="chapter fade-in" id="ch4">
+    <div class="chapter__label">第 四 章</div>
+    <h2 class="chapter__title">名義を戻す</h2>
+    <div class="chapter__date">2025年4月 — 6月</div>
+    <div class="chapter__image-wrap">
+      <img class="chapter__image"
+           src="images/ch04-modosu.webp"
+           alt="第4章 名義を戻す"
+           loading="lazy"
+           onerror="this.parentElement.classList.add('chapter__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += '第4章の画像は<br>images/ch04-modosu.webp<br>に配置してください';">
+    </div>
+  </section>
+
+  <section class="chapter fade-in" id="ch5">
+    <div class="chapter__label">第 五 章</div>
+    <h2 class="chapter__title">静香おばさんの死と手続き</h2>
+    <div class="chapter__date">2025年10月 — 11月</div>
+    <div class="chapter__image-wrap">
+      <img class="chapter__image"
+           src="images/ch05-tetsuduki.webp"
+           alt="第5章 静香おばさんの死と手続き"
+           loading="lazy"
+           onerror="this.parentElement.classList.add('chapter__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += '第5章の画像は<br>images/ch05-tetsuduki.webp<br>に配置してください';">
+    </div>
+  </section>
+
+  <section class="chapter fade-in" id="ch6">
+    <div class="chapter__label">第 六 章</div>
+    <h2 class="chapter__title">利文兄さんとの会話、振り返り</h2>
+    <div class="chapter__date">2026年2月 —</div>
+    <div class="chapter__image-wrap">
+      <img class="chapter__image"
+           src="images/ch06-furikaeri.webp"
+           alt="第6章 利文兄さんとの会話、振り返り"
+           loading="lazy"
+           onerror="this.parentElement.classList.add('chapter__image-wrap--placeholder'); this.style.display='none'; this.parentElement.innerHTML += '第6章の画像は<br>images/ch06-furikaeri.webp<br>に配置してください';">
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================== -->
+<!-- 第二部　詳しい経緯                -->
+<!-- ============================== -->
+<div class="section-divider">
+  <div class="section-divider__ornament">◇　第　二　部　◇</div>
+  <div class="section-divider__sub">D E T A I L S</div>
+  <div class="section-divider__main">詳しい経緯</div>
+  <div class="section-divider__line"></div>
+  <p class="section-divider__desc">
+    時系列に沿った記録です。<br>
+    交わした会話と出来事をできる限り忠実に再現してみました。
+  </p>
+</div>
+
+<div class="container">
+
+  <!-- Introduction -->
+  <section class="intro fade-in">
+    <p class="intro__text">
+      下記は私（仁昭）が 1000 万円の（養老）保険を<br>受取るにいたった経緯の説明となります。
+    </p>
+  </section>
+
+  <!-- 登場人物 -->
+  <section class="cast">
+    <div class="section-title fade-in">
+      <div class="section-title__sub">登 場 人 物</div>
+      <div class="section-title__main">関係者一覧</div>
+      <div class="section-title__line"></div>
+    </div>
+
+    <div class="cast__grid">
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--main">仁</div>
+        <div>
+          <div class="cast__name">仁昭（よしあき）</div>
+          <div class="cast__role">本人・語り手<br>飲食店経営／被保険者</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--shizu">静</div>
+        <div>
+          <div class="cast__name">静香 おばさん</div>
+          <div class="cast__role">仁昭の伯母／契約者<br>2025年10月 ご逝去</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--family">千</div>
+        <div>
+          <div class="cast__name">千草（ちぐさ）</div>
+          <div class="cast__role">仁昭の母／静香の妹<br>2021年4月 脳梗塞で闘病</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--family">譲</div>
+        <div>
+          <div class="cast__name">譲（ゆずる）</div>
+          <div class="cast__role">仁昭の兄</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--rel">小</div>
+        <div>
+          <div class="cast__name">小夜子 叔母さん</div>
+          <div class="cast__role">相続人代表者<br>手続きを担当</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--rel">嗣</div>
+        <div>
+          <div class="cast__name">嗣巳 おじさん</div>
+          <div class="cast__role">親族（小夜子叔母さんの夫）</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--other">千</div>
+        <div>
+          <div class="cast__name">千春 さん</div>
+          <div class="cast__role">親族<br>娘にも同じ保険あり</div>
+        </div>
+      </div>
+      <div class="cast__card fade-in">
+        <div class="cast__avatar cast__avatar--other">利</div>
+        <div>
+          <div class="cast__name">利文 兄さん</div>
+          <div class="cast__role">親族<br>2026年2月に相談相手</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 資金の流れ -->
+  <section class="cast">
+    <div class="section-title fade-in">
+      <div class="section-title__sub">概 略 図</div>
+      <div class="section-title__main">1000万円のながれ</div>
+      <div class="section-title__line"></div>
+    </div>
+
+    <div class="money-flow fade-in">
+      <div class="money-flow__title">保 険 金 の 流 れ</div>
+      <div class="money-flow__chain">
+        <div class="money-flow__node money-flow__node--start">
+          <div class="money-flow__node-label">契約・支払い</div>
+          <div class="money-flow__node-name">静香 おばさん</div>
+          <div class="money-flow__amount">2015年〜 毎年掛金</div>
+        </div>
+        <div class="money-flow__arrow"></div>
+        <div class="money-flow__node money-flow__node--mid">
+          <div class="money-flow__node-label">相続人代表者口座へ</div>
+          <div class="money-flow__node-name">小夜子 叔母さん</div>
+          <div class="money-flow__amount">2025年11月4日</div>
+        </div>
+        <div class="money-flow__arrow"></div>
+        <div class="money-flow__node money-flow__node--end">
+          <div class="money-flow__node-label">最終受取</div>
+          <div class="money-flow__node-name">仁昭（本人）</div>
+          <div class="money-flow__amount">1,000 万円</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline Title -->
+  <div class="section-title fade-in">
+    <div class="section-title__sub">時 系 列 で の 経 緯</div>
+    <div class="section-title__main">10年間の出来事</div>
+    <div class="section-title__line"></div>
+  </div>
+
+  <!-- Timeline -->
+  <div class="timeline">
+
+    <!-- ===== 2015 ===== -->
+    <div class="era-marker era-marker--2015 fade-in" id="era-2015">
+      <div class="era-marker__badge">2015</div>
+      <div class="era-marker__title">保険のはじまり</div>
+      <div class="era-marker__sub">静香おばさんからの申し出</div>
+    </div>
+
+    <div class="event event--2015 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2015年6月</div>
+            <span class="event__date-note">電話</span>
+          </div>
+        </div>
+        <div class="event__title">静香おばさんから電話がありました。</div>
+        <div class="quote">
+          <span class="quote__speaker">静香 おばさん</span>
+          妹であるお母さん（千草：私の母）には残してあげたいので、飲食店経営の大変さが分かる仁昭君を被保険者名義で養老保険をかけてあげる
+        </div>
+        <div class="event__text">と言われました。</div>
+      </div>
+    </div>
+
+    <div class="event event--2015 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"></path><path d="M5 21V7l8-4v18"></path><path d="M19 21V11l-6-4"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2015年7月</div>
+            <span class="event__date-note">郵便局・お礼</span>
+          </div>
+        </div>
+        <div class="event__title">郵便局にて養老保険の手続きを行いました。</div>
+        <div class="event__text">後で静香おばさんにお礼の電話をしました。</div>
+      </div>
+    </div>
+
+    <!-- ===== 2022 ===== -->
+    <div class="era-marker era-marker--2022 fade-in" id="era-2022">
+      <div class="era-marker__badge">2022</div>
+      <div class="era-marker__title">名義変更</div>
+      <div class="era-marker__sub">契約者と受取人を仁昭へ</div>
+    </div>
+
+    <div class="event event--2022 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+          </div>
+          <div>
+            <div class="event__date">2022年5月</div>
+            <span class="event__date-note">名義変更手続き</span>
+          </div>
+        </div>
+        <div class="event__title">静香おばさんから電話がありました。</div>
+        <div class="quote">
+          <span class="quote__speaker">静香 おばさん</span>
+          この保険証券（当時の契約者は静香おば）ごと仁昭君にあげるから門司郵便局で名義変更の手続きをしよう
+        </div>
+        <div class="event__text">
+          と電話がありました。<br>
+          二人で郵便局へ行き、契約者名義と満期保険金受取人ともに仁昭に変更していただきました。（この時、1000万円までは保険金の掛け金が残り 316 万円だったので、静香おばさんが一度に 316 万円を入金されました。
+        </div>
+        <div class="note">この後この保険については管轄が私の住民票がある柳川郵便局へ移りました。</div>
+        <div class="note">私の母は 2021 年 4 月に脳梗塞で倒れ闘病生活に入りました。</div>
+      </div>
+    </div>
+
+    <!-- ===== 2024 ===== -->
+    <div class="era-marker era-marker--2024 fade-in" id="era-2024">
+      <div class="era-marker__badge">2024</div>
+      <div class="era-marker__title">誤解の発生</div>
+      <div class="era-marker__sub">千春さんを介した経緯のすれ違い</div>
+    </div>
+
+    <div class="event event--2024 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2024年9月</div>
+            <span class="event__date-note">電話</span>
+          </div>
+        </div>
+        <div class="event__title">静香おばさんから電話がありました。</div>
+        <div class="quote">
+          <span class="quote__speaker">静香 おばさん</span>
+          千春の娘にも同じ養老保険をかけてて、その保険も仁昭君のと同じように手続きをしたいので、千春に手続きの仕方を教えてほしいんよ
+        </div>
+        <div class="event__text">と言われました。</div>
+      </div>
+    </div>
+
+    <div class="event event--2024 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2024年10月</div>
+            <span class="event__date-note">LINE</span>
+          </div>
+        </div>
+        <div class="event__title">千春さんからラインメッセージが届きました。</div>
+        <div class="quote">
+          <span class="quote__speaker">千春 さん（LINE）</span>
+          お手数だけど、仁昭君の保険証券の写真をラインで送って
+        </div>
+        <div class="event__text">
+          とありましたので、私はすぐにラインで写真を送りました。<br>
+          その後、私の保険の内容を千春さんは静香おばさんに説明されました。
+        </div>
+      </div>
+    </div>
+
+    <div class="event event--2024 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+          </div>
+          <div>
+            <div class="event__date">後日</div>
+            <span class="event__date-note">2024年・電話</span>
+          </div>
+        </div>
+        <div class="event__title">千春さんから電話がありました。</div>
+        <div class="quote">
+          <span class="quote__speaker">千春 さん</span>
+          今、静香おばさんと一緒にいるんだけど、この保険金は静香おばさんが亡くなった時にあげる保険て言いよるよ
+        </div>
+        <div class="event__text">と言われました。</div>
+
+        <div class="shiken">
+          <div class="shiken__label">※ 私 見</div>
+          <div class="shiken__text">
+            静香おばさんは、満期日の 7 月が来たら、私（仁昭）がこの保険金を受け取れることを理解しておられなかったのではないかと思います。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== 2025 ===== -->
+    <div class="era-marker era-marker--2025 fade-in" id="era-2025">
+      <div class="era-marker__badge">2025</div>
+      <div class="era-marker__title">名義の差し戻し、そして死</div>
+      <div class="era-marker__sub">受取人を静香おばさんへ戻し、その後ご逝去</div>
+    </div>
+
+    <div class="event event--2025 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2025年4月ごろ</div>
+            <span class="event__date-note">電話</span>
+          </div>
+        </div>
+        <div class="event__title">静香おばさんから電話がありました。</div>
+        <div class="quote">
+          <span class="quote__speaker">静香 おばさん</span>
+          仁昭君ごめんね、この保険は私が死んだ時にあげるつもりでおったんよ。満期保険金を一度私（静香おば）に戻して
+        </div>
+        <div class="event__text">と言われました。</div>
+        <div class="quote quote--me">
+          <span class="quote__speaker">仁昭（私）</span>
+          わー、そうなんですねー
+        </div>
+        <div class="event__text">といいました。</div>
+        <div class="quote quote--me">
+          <span class="quote__speaker">仁昭（私）</span>
+          それでは亡くなられた時は、いただけるようにお願いします
+        </div>
+        <div class="event__text">と私からお伝えしました。静香おばさんからは</div>
+        <div class="quote">
+          <span class="quote__speaker">静香 おばさん</span>
+          分かっとるよ。心配せんでいいよ。
+        </div>
+        <div class="event__text">と言われました。</div>
+      </div>
+    </div>
+
+    <div class="event event--2025 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"></polyline><path d="M20 20v-7a4 4 0 0 0-4-4H4"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2025年5月</div>
+            <span class="event__date-note">受取人を静香おばさんに戻す</span>
+          </div>
+        </div>
+        <div class="event__text">
+          柳川郵便局にて満期保険金受取人を園山静香に戻し、後日、保険証券を静香おばさん宅に郵便で送りました。
+        </div>
+      </div>
+    </div>
+
+    <div class="event event--2025 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">後日（6月ごろ）</div>
+            <span class="event__date-note">三人での会話</span>
+          </div>
+        </div>
+        <div class="event__text">
+          静香おばさん宅にて、私と静香おばさん、小夜子叔母さんの三人で話をしました。この時に、小夜子叔母さんから
+        </div>
+        <div class="quote">
+          <span class="quote__speaker">小夜子 叔母さん</span>
+          この保険金は静香おばさんが亡くなった時に仁昭君に残すから
+        </div>
+        <div class="event__text">
+          と言われました。<br>
+          この時に、私はよく意味が分からなかったのですが、まさよし叔父さんにかけられていた保険とその分配についても少し話が出ました。
+        </div>
+      </div>
+    </div>
+
+    <div class="event event--2025 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card" style="background: linear-gradient(to right, #f0e6d8, #fbf7ee);">
+        <div class="event__header">
+          <div class="event__icon" style="background: rgba(122,58,58,0.15);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#7a3a3a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2025年10月</div>
+            <span class="event__date-note">ご逝去</span>
+          </div>
+        </div>
+        <div class="event__title" style="color: var(--era-2025);">静香おばさんが亡くなれました。</div>
+      </div>
+    </div>
+
+    <div class="event event--2025 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+          </div>
+          <div>
+            <div class="event__date">葬儀後</div>
+            <span class="event__date-note">2025年10月・嗣巳おじさん宅</span>
+          </div>
+        </div>
+        <div class="event__text">
+          静香おばさんの葬儀の後、嗣巳おじさんと小夜子叔母さんから自宅に呼ばれました。
+        </div>
+        <div class="event__text">小夜子叔母さんから</div>
+        <div class="quote">
+          <span class="quote__speaker">小夜子 叔母さん</span>
+          仁昭君に掛けられている保険証券の原本を持っているから持ってくるね
+        </div>
+        <div class="event__text">と言われました。続けて</div>
+        <div class="quote">
+          <span class="quote__speaker">小夜子 叔母さん</span>
+          私（小夜子叔母さん）が相続人（の代表）やから、手続きできるよ。被保険者は仁昭君やし
+        </div>
+        <div class="event__text">と言われました。嗣巳おじさんから</div>
+        <div class="quote">
+          <span class="quote__speaker">嗣巳 おじさん</span>
+          このままにしとったら国のもんになってしまうよ。早くした方がいいと思うけどなー。
+        </div>
+        <div class="event__text">と言われました。</div>
+
+        <div class="note">
+          私は本当にこの保険金を受け取れるのか分からなかったので、柳川郵便局の担当者と会って話をしました。その時に言われたことは
+          <div class="quote" style="margin-top: 10px;">
+            <span class="quote__speaker">柳川郵便局 担当者</span>
+            この保険金は相続人の同意が得られれば仁昭さんが受け取れます。また相続人の代表者の方が手続きをされれば仁昭さんが受けとることができます
+          </div>
+          と言われました。
+        </div>
+      </div>
+    </div>
+
+    <div class="event event--2025 fade-in">
+      <div class="event__dot"></div>
+      <div class="event__card">
+        <div class="event__header">
+          <div class="event__icon" style="background: var(--accent-bg);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#6b2c2c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <div>
+            <div class="event__date">2025年11月4日</div>
+            <span class="event__date-note">門司郵便局・受取</span>
+          </div>
+        </div>
+        <div class="event__text">
+          私（仁昭）は、小夜子叔母さんが相続人の代表者であると聞いて信じていましたので、小夜子叔母さんと二人で門司郵便局へ行き、保険の窓口にて叔母さんに手続きをしていただきました。保険金は先に相続人代表者である小夜子叔母さんの口座に振り込まれ、その後、小夜子叔母さんから保険金 1000 万円を私の口座に振り込んでいただきました。
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <!-- /timeline -->
+
+  <!-- 補足説明 -->
+  <section class="supplement fade-in" id="hosoku">
+    <div class="supplement__title">
+      <div class="supplement__title-sub">S U P P L E M E N T</div>
+      <div class="supplement__title-main">補 足 説 明</div>
+    </div>
+
+    <div class="supplement__item">
+      <div class="supplement__q">
+        なぜ満期保険金受取人を静香おばさんに戻すことになったのか？についてですが、
+      </div>
+      <div class="supplement__a">
+        <span class="supplement__arrow">⇒</span>静香おばさんは
+        <div class="quote" style="margin: 10px 0;">
+          <span class="quote__speaker">静香 おばさん</span>
+          満期日（2025 年 7 月）が来て、私が元気なうちに仁昭君が保険金を受け取れると思っていなかった。私が死ぬときに残すから
+        </div>
+        と言われたのが理由です。
+      </div>
+    </div>
+
+    <div class="supplement__item">
+      <div class="supplement__q">
+        今年 2026 年 2 月に全体ライン上で母の病状を心配していただいていた利文兄さんにお会いしました。
+      </div>
+      <div class="supplement__a">
+        母のお葬式は私と兄の譲の二人で行うようにと母が言い続けていたことをご説明しました。同時に保険について利文兄さんはご存知でないと思いましたので静香おばさんがかけてくれていた保険についても説明しました。<br><br>
+        利文兄さんはその保険について知っておられたようで
+        <div class="quote" style="margin: 10px 0;">
+          <span class="quote__speaker">利文 兄さん</span>
+          司法書士を入れれば手続きできるということで、保険金 1000 万円を諸藤三兄弟で分け、故静香おばさんのその他の相続財産を受取る権利を放棄すればいいんじゃないか
+        </div>
+        と言われました。
+        <div class="quote" style="margin: 10px 0;">
+          <span class="quote__speaker">利文 兄さん</span>
+          そうすれば、仁昭は横領罪にならないし、実際に手続きをした小夜子叔母さんも文書何とか偽証罪（正式な名所は覚えていません）にならないので、この方法がいいように思うけどなー
+        </div>
+        と言われました。<br><br>
+        利文兄さんは本当に私がこのままだと横領罪になる可能性があるということを心配されてこの提案をされたのだと思います。私もその時は不安に感じましたが、私と兄はその場では即答できませんでした。
+      </div>
+    </div>
+
+    <div class="supplement__item">
+      <div class="supplement__q">
+        それと、この保険のいきさつを知る小夜子叔母さんは、
+      </div>
+      <div class="supplement__a">
+        郵便局での手続き並びに私への送金などは、本当に善意で行っていただいたものだと思っています。
+      </div>
+    </div>
+  </section>
+
+</div>
+<!-- /container -->
+
+<!-- Closing -->
+<section class="closing">
+  <div class="closing__seal">— 結 び に —</div>
+  <p class="closing__text">
+    以上がこの保険金に関するいきさつとなります。<br>
+    この保険は静香おばさんに 2015 年から毎年かけていただいていた保険で、その時から約 10 年が経ち、最後は、叔母さんが大腸がんを患われ亡くなられました。<br><br>
+    この保険もその前後で急にいろんな展開となり、私自身、静香おばさんの善意に感謝しつつも、急に名義変更を求められた理由が理解できなかったのが正直な気持ちでした。
+  </p>
+  <div class="closing__seal" style="margin-top:24px;">— 以 上 —</div>
+  <div class="closing__signature">2 0 2 6 年 5 月 1 1 日　記</div>
+</section>
+
+<!-- Menu Overlay -->
+<div class="menu-overlay" id="menuOverlay" role="dialog" aria-modal="true" aria-labelledby="menuTitle">
+  <div class="menu-panel">
+    <div class="menu-panel__header">
+      <div class="menu-panel__title" id="menuTitle">目 次</div>
+      <button class="menu-panel__close" id="menuClose" aria-label="メニューを閉じる">×</button>
+    </div>
+
+    <!-- トップへ -->
+    <div class="menu-section">
+      <ul class="menu-list">
+        <li class="menu-list__item menu-list__item--top">
+          <a class="menu-list__link" href="#top" data-jump>
+            <div class="menu-list__num">▲</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">ページ最上部へ</div>
+              <div class="menu-list__date">タイトルに戻る</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--top">
+          <a class="menu-list__link" href="#preface" data-jump>
+            <div class="menu-list__num">前</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">前書き</div>
+              <div class="menu-list__date">相続人のみなさまへ</div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 第一部 漫画 -->
+    <div class="menu-section">
+      <div class="menu-section__label">第 一 部 ・ 漫 画</div>
+      <ul class="menu-list">
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#manga-cover" data-jump>
+            <div class="menu-list__num">表</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">表紙（カバー）</div>
+              <div class="menu-list__date">COVER</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#ch1" data-jump>
+            <div class="menu-list__num">一</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">保険のはじまり</div>
+              <div class="menu-list__date">2015年6月 — 7月</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#ch2" data-jump>
+            <div class="menu-list__num">二</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">名義変更</div>
+              <div class="menu-list__date">2022年5月</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#ch3" data-jump>
+            <div class="menu-list__num">三</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">誤解の発生</div>
+              <div class="menu-list__date">2024年9月 — 10月</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#ch4" data-jump>
+            <div class="menu-list__num">四</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">名義を戻す</div>
+              <div class="menu-list__date">2025年4月 — 6月</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#ch5" data-jump>
+            <div class="menu-list__num">五</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">静香おばさんの死と手続き</div>
+              <div class="menu-list__date">2025年10月 — 11月</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--manga">
+          <a class="menu-list__link" href="#ch6" data-jump>
+            <div class="menu-list__num">六</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">利文兄さんとの会話、振り返り</div>
+              <div class="menu-list__date">2026年2月 —</div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 第二部 詳しい経緯 -->
+    <div class="menu-section menu-section--detail">
+      <div class="menu-section__label">第 二 部 ・ 詳 細</div>
+      <ul class="menu-list">
+        <li class="menu-list__item">
+          <a class="menu-list__link" href="#era-2015" data-jump>
+            <div class="menu-list__num">2015</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">保険のはじまり</div>
+              <div class="menu-list__date">静香おばさんからの申し出</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--2022">
+          <a class="menu-list__link" href="#era-2022" data-jump>
+            <div class="menu-list__num">2022</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">名義変更</div>
+              <div class="menu-list__date">契約者と受取人を仁昭へ</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--2024">
+          <a class="menu-list__link" href="#era-2024" data-jump>
+            <div class="menu-list__num">2024</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">誤解の発生</div>
+              <div class="menu-list__date">経緯のすれ違い</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--2025">
+          <a class="menu-list__link" href="#era-2025" data-jump>
+            <div class="menu-list__num">2025</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">差し戻しと死</div>
+              <div class="menu-list__date">名義を戻し、ご逝去、受取</div>
+            </div>
+          </a>
+        </li>
+        <li class="menu-list__item menu-list__item--note">
+          <a class="menu-list__link" href="#hosoku" data-jump>
+            <div class="menu-list__num">補足</div>
+            <div class="menu-list__content">
+              <div class="menu-list__name">補足説明</div>
+              <div class="menu-list__date">2026年2月 利文兄さんとの会話ほか</div>
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+</div>
+
+<!-- Back to Top -->
+<button class="to-top" id="toTop" aria-label="ページの最上部に戻る">
+  <span class="to-top__arrow">↑</span>
+  <span class="to-top__label">TOP</span>
+</button>
+
+<script>
+  // ===== Progress bar =====
+  const progressFill = document.getElementById('progressFill');
+  const toTopBtn = document.getElementById('toTop');
+
+  function onScroll() {
+    const scrollTop = window.scrollY;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const percent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    progressFill.style.width = percent + '%';
+
+    // Show "back to top" button after scrolling down 400px
+    if (scrollTop > 400) {
+      toTopBtn.classList.add('is-visible');
+    } else {
+      toTopBtn.classList.remove('is-visible');
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // ===== Hamburger menu =====
+  const menuBtn = document.getElementById('menuBtn');
+  const menuOverlay = document.getElementById('menuOverlay');
+  const menuClose = document.getElementById('menuClose');
+
+  function openMenu() {
+    menuOverlay.classList.add('is-open');
+    menuBtn.classList.add('is-active');
+    menuBtn.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    menuOverlay.classList.remove('is-open');
+    menuBtn.classList.remove('is-active');
+    menuBtn.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  menuBtn.addEventListener('click', () => {
+    if (menuOverlay.classList.contains('is-open')) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
+  });
+  menuClose.addEventListener('click', closeMenu);
+  menuOverlay.addEventListener('click', (e) => {
+    if (e.target === menuOverlay) closeMenu();
+  });
+  document.querySelectorAll('[data-jump]').forEach(link => {
+    link.addEventListener('click', () => {
+      setTimeout(closeMenu, 250);
+    });
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menuOverlay.classList.contains('is-open')) {
+      closeMenu();
+    }
+  });
+
+  // ===== Back to top =====
+  toTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // ===== Hero amount count-up =====
+  const amountEl = document.getElementById('amountNumber');
+  if (amountEl) {
+    const target = parseInt(amountEl.dataset.target, 10) || 1000;
+    const duration = 1800;
+    const startDelay = 2100;
+    setTimeout(() => {
+      const startTime = performance.now();
+      function step(now) {
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        // ease-out cubic
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const value = Math.floor(eased * target);
+        amountEl.textContent = value.toLocaleString();
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        } else {
+          amountEl.textContent = target.toLocaleString();
+        }
+      }
+      requestAnimationFrame(step);
+    }, startDelay);
+  }
+
+  // ===== Fade-in observer =====
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+  fadeEls.forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
